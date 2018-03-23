@@ -10,5 +10,5 @@ Créée au FabLab de Neuchâtel, le plateau de jeu est découpé à la laser et 
 Matériel: contreplaqué de peuplier en 4mm et PLA
 Makers: Illustrations par Mélanie Thomas et réalisation par Hélène Carrel
 
-![](https://github.com/LnCarrel/game_senet/blob/master/doc/images/version1_ensemble.JPG)
-![](https://github.com/LnCarrel/game_senet/blob/master/doc/images/version1_lasercutting.JPG)
+![](https://github.com/LnCarrel/game_senet/blob/master/images/version1_ensemble.JPG)
+![](https://github.com/LnCarrel/game_senet/blob/master/images/version1_lasercutting.JPG)
