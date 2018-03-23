@@ -2,7 +2,7 @@ Welcome to the game_senet wiki!
 
 # Informations
 
-Dans le but d'animer un atelier de création de jeu à [Ludesco](www.ludesco.ch), le [FabLab de Tours](www.funlab.fr), l'association [Dcalk](www.dcalk.fr), [le FabLab de Neuchâtel](www.fablab-neuch.ch) et le [FabLab ici autour](www-fablab-iciautour.ch) ont collaborés et testés différents processus pour la fabrication d'un jeu issu du domaine public, le Senet.
+Dans le but d'animer un atelier de création de jeu à [Ludesco](http://www.ludesco.ch), le [FabLab de Tours](http://www.funlab.fr), l'association [Dcalk](http://www.dcalk.org), [le FabLab de Neuchâtel](http://www.fablab-neuch.ch) et le [FabLab ici autour](http://www.fablab-iciautour.ch) ont collaborés et testés différents processus pour la fabrication d'un jeu issu du domaine public, le Senet.
 
 # Version 1:
 
